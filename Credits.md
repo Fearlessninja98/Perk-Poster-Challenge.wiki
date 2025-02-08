@@ -1,5 +1,3 @@
-# CREDITS
-
 * Fearlessninja98
 * Madgaz
 * Harrybo21
